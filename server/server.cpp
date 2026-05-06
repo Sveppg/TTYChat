@@ -1,9 +1,14 @@
+/*
+A Broadcasting server to send messages over loopback internal interface 127.0.0.1
+to all clients which are open on the clients system.
+*/
 #include <iostream>
 #include <thread>
 #include <vector>
 #include <mutex>
 #include <netinet/in.h>
 #include <unistd.h>
+#include <algorithm>
 
 #define BUF_SIZE 1024
 
